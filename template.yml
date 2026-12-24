@@ -24,7 +24,7 @@ Resources:
         Bucket: !Ref Bucket
         Key: !Ref Package
       Handler: src/leaderboards.handler
-      Runtime: nodejs24.x
+      Runtime: nodejs26.x
       Architectures:
         - arm64
       Timeout: 300
@@ -50,7 +50,7 @@ Resources:
         Bucket: !Ref Bucket
         Key: !Ref Package
       Handler: src/api.handler
-      Runtime: nodejs24.x
+      Runtime: nodejs26.x
       Architectures:
         - arm64
       Timeout: 300
