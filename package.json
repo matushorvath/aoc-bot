@@ -42,7 +42,7 @@
     "devDependencies": {
         "@eslint/js": "^10.0.1",
         "@vitest/coverage-v8": "^5.1.2",
-        "@vitest/eslint-plugin": "^1.6.28",
+        "@vitest/eslint-plugin": "^1.6.29",
         "eslint": "^10.17.0",
         "globals": "^17.15.1",
         "prebuilt-tdlib": "=0.1008072.0",
